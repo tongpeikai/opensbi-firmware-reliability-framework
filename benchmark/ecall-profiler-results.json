@@ -1,0 +1,20 @@
+{
+  "machine": "qemu-virt",
+  "memory_mb": 128,
+  "workload": {"base_get_spec_version": 32, "unknown_extension": 4, "dbcn_console_write": 1},
+  "mode_0_off_or_full": [
+    {"ext":"0x4442434e","fid":"0x0","calls":1,"errors":0,"total_ticks":2185},
+    {"ext":"0x10","fid":"0x0","calls":32,"errors":0,"total_ticks":179},
+    {"ext":"0xdead","fid":"0x0","calls":4,"errors":4,"total_ticks":100}
+  ],
+  "mode_1_fixed_period_4": [
+    {"ext":"0x10","fid":"0x0","calls":8,"errors":0,"total_ticks":94},
+    {"ext":"0xdead","fid":"0x0","calls":1,"errors":1,"total_ticks":1}
+  ],
+  "mode_2_adaptive_period_4": [
+    {"ext":"0x4442434e","fid":"0x0","calls":1,"errors":0,"total_ticks":73887},
+    {"ext":"0x10","fid":"0x0","calls":31,"errors":0,"total_ticks":218},
+    {"ext":"0xdead","fid":"0x0","calls":1,"errors":1,"total_ticks":4}
+  ],
+  "interpretation": "Raw QEMU CSR_TIME ticks only; not silicon latency. Counts differ because sampled calls are intentionally bounded."
+}

@@ -1,0 +1,5 @@
+{
+  "source": "scripts/rf_budget_gate.sh",
+  "limits_bytes": {"text": 1048576, "data": 262144, "bss": 262144},
+  "status": "gate script added; run against the selected build ELF"
+}

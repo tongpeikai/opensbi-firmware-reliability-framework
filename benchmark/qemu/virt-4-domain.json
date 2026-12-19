@@ -1,0 +1,95 @@
+{
+  "file": "/tmp/rf-domain-qemu.log",
+  "booted": true,
+  "harts": 4,
+  "payload": true,
+  "ecalls": [
+    {
+      "ext": "0x4442434e",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 6350
+    },
+    {
+      "ext": "0x10",
+      "fid": "0x0",
+      "calls": 32,
+      "errors": 0,
+      "total_ticks": 190
+    },
+    {
+      "ext": "0xdead",
+      "fid": "0x0",
+      "calls": 4,
+      "errors": 4,
+      "total_ticks": 106
+    },
+    {
+      "ext": "0x735049",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 2361
+    },
+    {
+      "ext": "0x52464e43",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 1043
+    },
+    {
+      "ext": "0x48534d",
+      "fid": "0x2",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 511
+    },
+    {
+      "ext": "0x48534d",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 2183
+    }
+  ],
+  "events": [
+    {
+      "event": 2,
+      "count": 2
+    },
+    {
+      "event": 4,
+      "count": 1
+    },
+    {
+      "event": 5,
+      "count": 46
+    },
+    {
+      "event": 10,
+      "count": 1
+    },
+    {
+      "event": 11,
+      "count": 1
+    },
+    {
+      "event": 12,
+      "count": 2
+    },
+    {
+      "event": 13,
+      "count": 4
+    },
+    {
+      "event": 14,
+      "count": 1
+    },
+    {
+      "event": 17,
+      "count": 47
+    }
+  ]
+}

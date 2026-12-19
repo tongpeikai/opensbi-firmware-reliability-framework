@@ -1,0 +1,83 @@
+{
+  "file": "benchmark/qemu/virt-4-wait.log",
+  "booted": true,
+  "harts": 4,
+  "payload": true,
+  "ecalls": [
+    {
+      "ext": "0x4442434e",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 56700
+    },
+    {
+      "ext": "0x10",
+      "fid": "0x0",
+      "calls": 32,
+      "errors": 0,
+      "total_ticks": 204
+    },
+    {
+      "ext": "0xdead",
+      "fid": "0x0",
+      "calls": 4,
+      "errors": 4,
+      "total_ticks": 112
+    },
+    {
+      "ext": "0x735049",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 3005
+    },
+    {
+      "ext": "0x52464e43",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 1600
+    },
+    {
+      "ext": "0x48534d",
+      "fid": "0x2",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 516
+    },
+    {
+      "ext": "0x48534d",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 1,
+      "total_ticks": 691
+    }
+  ],
+  "events": [
+    {
+      "event": 2,
+      "count": 2
+    },
+    {
+      "event": 4,
+      "count": 1
+    },
+    {
+      "event": 10,
+      "count": 1
+    },
+    {
+      "event": 11,
+      "count": 1
+    },
+    {
+      "event": 12,
+      "count": 2
+    },
+    {
+      "event": 13,
+      "count": 4
+    }
+  ]
+}

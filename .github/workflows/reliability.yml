@@ -1,0 +1,23 @@
+name: opensbi-reliability
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install RISC-V toolchain
+        run: sudo apt-get update && sudo apt-get install -y gcc-riscv64-linux-gnu
+      - name: Build disabled baseline
+        run: make O=build-ci-off PLATFORM=generic CROSS_COMPILE=riscv64-linux-gnu- -j2
+      - name: Build enabled framework
+        run: |
+          make O=build-ci-on PLATFORM=generic CROSS_COMPILE=riscv64-linux-gnu- -j2
+          sed -i -e 's/^CONFIG_SBI_RF=.*/CONFIG_SBI_RF=y/' \
+                 -e 's/^# CONFIG_SBI_RF is not set/CONFIG_SBI_RF=y/' \
+                 build-ci-on/platform/generic/kconfig/.config
+          touch build-ci-on/platform/generic/kconfig/.config
+          make O=build-ci-on PLATFORM=generic CROSS_COMPILE=riscv64-linux-gnu- -j2
+      - name: Enforce ELF resource budget
+        run: ELF=build-ci-on/platform/generic/firmware/fw_payload.elf sh scripts/rf_budget_gate.sh
+      - name: Validate recorded artifacts
+        run: python3 scripts/validate_rf_artifacts.py .

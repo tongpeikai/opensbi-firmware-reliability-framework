@@ -1,0 +1,112 @@
+{
+  "source": "benchmark/ecall-profiler-results.json",
+  "modes": {
+    "mode_0_off_or_full": {
+      "metrics": [
+        {
+          "ext": "0x4442434e",
+          "fid": "0x0",
+          "expected_calls": 1,
+          "sampled_calls": 1,
+          "sample_rate": 1.0,
+          "count_error": 0,
+          "absolute_count_error": 0
+        },
+        {
+          "ext": "0x10",
+          "fid": "0x0",
+          "expected_calls": 32,
+          "sampled_calls": 32,
+          "sample_rate": 1.0,
+          "count_error": 0,
+          "absolute_count_error": 0
+        },
+        {
+          "ext": "0xdead",
+          "fid": "0x0",
+          "expected_calls": 4,
+          "sampled_calls": 4,
+          "sample_rate": 1.0,
+          "count_error": 0,
+          "absolute_count_error": 0
+        }
+      ],
+      "observed_calls": 37,
+      "expected_calls": 37,
+      "sampling_note": "unknown calls are sampled records, not inferred calls"
+    },
+    "mode_1_fixed_period_4": {
+      "metrics": [
+        {
+          "ext": "0x4442434e",
+          "fid": "0x0",
+          "expected_calls": 1,
+          "sampled_calls": 0,
+          "sample_rate": 0.0,
+          "count_error": -1,
+          "absolute_count_error": 1
+        },
+        {
+          "ext": "0x10",
+          "fid": "0x0",
+          "expected_calls": 32,
+          "sampled_calls": 8,
+          "sample_rate": 0.25,
+          "count_error": -24,
+          "absolute_count_error": 24
+        },
+        {
+          "ext": "0xdead",
+          "fid": "0x0",
+          "expected_calls": 4,
+          "sampled_calls": 1,
+          "sample_rate": 0.25,
+          "count_error": -3,
+          "absolute_count_error": 3
+        }
+      ],
+      "observed_calls": 9,
+      "expected_calls": 37,
+      "sampling_note": "unknown calls are sampled records, not inferred calls"
+    },
+    "mode_2_adaptive_period_4": {
+      "metrics": [
+        {
+          "ext": "0x4442434e",
+          "fid": "0x0",
+          "expected_calls": 1,
+          "sampled_calls": 1,
+          "sample_rate": 1.0,
+          "count_error": 0,
+          "absolute_count_error": 0
+        },
+        {
+          "ext": "0x10",
+          "fid": "0x0",
+          "expected_calls": 32,
+          "sampled_calls": 31,
+          "sample_rate": 0.96875,
+          "count_error": -1,
+          "absolute_count_error": 1
+        },
+        {
+          "ext": "0xdead",
+          "fid": "0x0",
+          "expected_calls": 4,
+          "sampled_calls": 1,
+          "sample_rate": 0.25,
+          "count_error": -3,
+          "absolute_count_error": 3
+        }
+      ],
+      "observed_calls": 33,
+      "expected_calls": 37,
+      "sampling_note": "unknown calls are sampled records, not inferred calls"
+    }
+  },
+  "limitations": [
+    "QEMU CSR_TIME ticks are not silicon latency",
+    "raw runs do not isolate instrumentation overhead with a cycle-counter control",
+    "adaptive mode is the recorded bounded policy, not a statistical confidence estimate"
+  ]
+}

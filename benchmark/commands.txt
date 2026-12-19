@@ -1,0 +1,10 @@
+# WSL2, from an ASCII checkout alias or native ext4 copy
+make O=build-off PLATFORM=generic CROSS_COMPILE=riscv64-linux-gnu- -j2
+make O=build-rf PLATFORM=generic CROSS_COMPILE=riscv64-linux-gnu- -j2
+ELF=build-rf/platform/generic/firmware/fw_payload.elf ./scripts/rf_budget_gate.sh
+QEMU=qemu-system-riscv64 FIRMWARE=build-rf/platform/generic/firmware/fw_payload.bin HARTS=4 ./scripts/run_qemu.sh > benchmark/qemu/virt-4.log 2>&1
+python3 scripts/parse_qemu_rf.py benchmark/qemu/virt-4.log
+python3 scripts/validate_rf_artifacts.py .
+
+# The recorded local QEMU run used QEMU 8.2.2, -machine virt, -m 128M,
+# and -smp 1/2/4. QEMU timing is not silicon timing.

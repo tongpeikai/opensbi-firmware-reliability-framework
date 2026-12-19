@@ -1,0 +1,11 @@
+{
+  "command": "python3 scripts/validate_rf_artifacts.py .",
+  "checks": [
+    "booted payload evidence for 1/2/4 harts",
+    "bounded legal ECALL workload count",
+    "unknown Extension error observation",
+    "Scratch <= 4096 bytes",
+    "resource budget manifest consistency"
+  ],
+  "scope": "artifact consistency only; not silicon validation"
+}

@@ -1,0 +1,58 @@
+{
+  "file": "benchmark/qemu/virt-4-workload.log",
+  "booted": true,
+  "harts": 4,
+  "payload": true,
+  "ecalls": [
+    {
+      "ext": "0x4442434e",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 76943
+    },
+    {
+      "ext": "0x10",
+      "fid": "0x0",
+      "calls": 32,
+      "errors": 0,
+      "total_ticks": 216
+    },
+    {
+      "ext": "0xdead",
+      "fid": "0x0",
+      "calls": 4,
+      "errors": 4,
+      "total_ticks": 114
+    },
+    {
+      "ext": "0x735049",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 3029
+    },
+    {
+      "ext": "0x52464e43",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 1684
+    },
+    {
+      "ext": "0x48534d",
+      "fid": "0x2",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 513
+    },
+    {
+      "ext": "0x48534d",
+      "fid": "0x0",
+      "calls": 1,
+      "errors": 0,
+      "total_ticks": 1786
+    }
+  ],
+  "events": []
+}

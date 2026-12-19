@@ -1,0 +1,1 @@
+{"platform":"generic","build":"build-rf","files":[{"file":"fw_dynamic.elf","size":2581312},{"file":"fw_jump.elf","size":2580888},{"file":"fw_payload.elf","size":2591528}]}

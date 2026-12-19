@@ -1,0 +1,2 @@
+qemu-system-riscv64: Unable to get size of device tree file '/tmp/virt-rf-small.dtb'
+qemu-system-riscv64: load_device_tree() failed

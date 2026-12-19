@@ -1,0 +1,7 @@
+{
+  "source": "benchmark/resource-disabled.json and benchmark/resource-enabled.json",
+  "disabled_bytes": {"fw_dynamic": 2581344, "fw_jump": 2580920, "fw_payload": 2591560},
+  "enabled_bytes": {"fw_dynamic": 2592376, "fw_jump": 2591952, "fw_payload": 2602592},
+  "delta_bytes": {"fw_dynamic": 11032, "fw_jump": 11032, "fw_payload": 11032},
+  "note": "Build artifact size delta only; not runtime performance. Later source revisions may change these numbers."
+}

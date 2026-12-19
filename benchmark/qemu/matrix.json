@@ -1,0 +1,30 @@
+[
+  {
+    "log": "benchmark/qemu/virt-1-workload-latest.log",
+    "harts": 1,
+    "booted": true,
+    "payload": true,
+    "ecall_records": 6
+  },
+  {
+    "log": "benchmark/qemu/virt-1-workload.log",
+    "harts": 1,
+    "booted": true,
+    "payload": true,
+    "ecall_records": 3
+  },
+  {
+    "log": "benchmark/qemu/virt-2-workload.log",
+    "harts": 2,
+    "booted": true,
+    "payload": true,
+    "ecall_records": 6
+  },
+  {
+    "log": "benchmark/qemu/virt-4-workload.log",
+    "harts": 4,
+    "booted": true,
+    "payload": true,
+    "ecall_records": 7
+  }
+]

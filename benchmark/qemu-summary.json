@@ -1,0 +1,12 @@
+{
+  "machine": "virt",
+  "memory_mb": 128,
+  "qemu_version": "8.2.2",
+  "runs": [
+    {"harts": 1, "firmware": "CONFIG_SBI_RF=y", "booted": true, "payload": "Test payload running"},
+    {"harts": 2, "firmware": "CONFIG_SBI_RF=y", "booted": true, "payload": "Test payload running"},
+    {"harts": 4, "firmware": "CONFIG_SBI_RF=y", "booted": true, "payload": "Test payload running"},
+    {"harts": 1, "firmware": "CONFIG_SBI_RF=n", "booted": true, "payload": "Test payload running"}
+  ],
+  "limitations": ["QEMU timing is not silicon performance", "results are workload-level, not a formal stress proof"]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "benchmark/qemu/virt-4-workload.log",
+  "heap_kb": {
+    "total": 49,
+    "reserved": 0,
+    "used": 14,
+    "free": 33
+  },
+  "scratch_bytes": {
+    "total": 4096,
+    "used": 1664,
+    "free": 2432
+  }
+}

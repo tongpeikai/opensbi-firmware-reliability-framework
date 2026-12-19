@@ -1,0 +1,12 @@
+{
+  "platform": "qemu-virt",
+  "harts": 1,
+  "unit": "QEMU CSR_TIME ticks",
+  "phases": {
+    "scratch": 130,
+    "heap": 57,
+    "platform": 201,
+    "ecall": 64
+  },
+  "note": "QEMU timing, not silicon timing"
+}
